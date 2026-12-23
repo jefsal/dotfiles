@@ -51,3 +51,9 @@ Also includes case-insensitive tab completion and a few aliases.
 Stows `~/.config/rex/init.lua` with `Ctrl+Space` tmux-style keybindings, a one-shot
 `prefix-w` mode (`Ctrl+Space` `w`), and a modal `resize` mode (`Ctrl+Space` `Shift+R`).
 Apply changes live with `Ctrl+Space` `r` or `rex config reload`.
+
+On macOS, apply app preferences (Desert + Gruvbox themes, font, bold-bright colors,
+and `~/.local/bin/rex` CLI symlink) without tracking the raw `.plist`:
+```sh
+./scripts/setup-rex-macos.sh --restart
+```
